@@ -1,6 +1,6 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&random=false&width=520&lines=Hello%F0%9F%91%8B+I'm+Abdelkader;Senior+Frontend+Engineer;React+%C2%B7+Next.js+%C2%B7+TypeScript)](https://kadersettah.com)
 
-## 🚀 Senior Frontend Engineer | Frontend Team Lead at United Remote
+## 🚀 Senior Frontend Engineer | Ex Frontend Team Lead at United Remote
 
 I build fast, accessible, production-grade web apps, plus the design systems and developer tooling that help engineering teams ship faster. I work mostly with **React, Next.js, Astro and TypeScript**, with Nx monorepos, GraphQL and Directus behind them.
 
@@ -12,12 +12,12 @@ I build fast, accessible, production-grade web apps, plus the design systems and
 - 🛠️ **-80% delivery time and cost** for new casino frontends with an internal Node.js and TypeScript CLI that scaffolds them from templates (Nx, interactive prompts, automated Git setup)
 - 🧩 **-40% project launch time** with a shared React and TypeScript component library used across several brands
 - 📦 **-80% new project setup time** at Gain Changer by publishing a private React component library as an npm package
-- 👥 Leading a team of 5: code review standards, Next.js checklists, sprint planning and monthly 1:1s
+- 👥 Led a team of 5 at United Remote: code review standards, Next.js checklists, sprint planning and monthly 1:1s
 
 ```typescript
 const abdelkader = {
-  role: "Frontend Team Lead @ United Remote",
-  previously: ["Senior Frontend Developer @ United Remote", "Gain Changer"],
+  role: "Senior Frontend Engineer",
+  previously: ["Frontend Team Lead @ United Remote", "Software Engineer @ Kintsu", "Gain Changer"],
 
   stack: {
     frontend: ["React", "Next.js", "Astro", "TypeScript", "Zustand", "Redux"],
@@ -72,7 +72,7 @@ const abdelkader = {
 | **🐾 VetControlLog** | Controlled substance log for U.S. veterinary clinics, with an append-only ledger. Built solo. | Next.js, NestJS, Prisma, PostgreSQL | [Live](https://vetcontrollog.com) |
 | **📄 FillWizard** | PDF form autofill SaaS. A Gemini and Document AI pipeline finds fields on scanned PDFs. Built solo. | Next.js, NestJS, Prisma, Redis/BullMQ | [Live](https://www.fillwizard.com) · [Case study](https://kadersettah.com/projects/fillwizard) |
 | **🏗️ LienDone** | Lien waiver management for U.S. construction, with a no-account signing flow for subcontractors | Next.js, TypeScript, shadcn/ui, NestJS | [Live](https://www.liendone.com) · [Case study](https://kadersettah.com/projects/liendone) |
-| **🪙 Kintsu** | Web3 liquid staking DApp and landing site. Led the frontend architecture. | Next.js, Wagmi, Privy, Directus | [Live](https://kintsu.xyz/) · [Case study](https://kadersettah.com/projects/kintsu) |
+| **🪙 Kintsu** | Web3 liquid staking DApp and landing site. Built the frontend. | Next.js, Wagmi, Privy, Directus | [Live](https://kintsu.xyz/) · [Case study](https://kadersettah.com/projects/kintsu) |
 | **☸️ Kedify** | Marketing site for a Kubernetes autoscaling SaaS | Astro, TypeScript, Web Components | [Live](https://kedify.io/) · [Case study](https://kadersettah.com/projects/kedify) |
 | **🏛️ ZForm (ZGov)** | Form-heavy app digitizing government workflows | React, Apollo GraphQL, Formik | [Case study](https://kadersettah.com/projects/zform) |
 | **💎 Charmant** | E-commerce storefront for a Saudi perfume brand | Zid, HTML, CSS, JavaScript | [Live](https://charmant-sa.com/) · [Case study](https://kadersettah.com/projects/charmant) |
