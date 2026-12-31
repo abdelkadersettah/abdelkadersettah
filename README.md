@@ -4,7 +4,7 @@
 
 I build fast, accessible, production-grade web apps, plus the design systems and developer tooling that help engineering teams ship faster. I work mostly with **React, Next.js, Astro and TypeScript**, with Nx monorepos, GraphQL and Directus behind them.
 
-📍 Based in Malta (CET). Open to remote work and EU relocation, available with 1 week's notice.
+📍 Based in Algeria (UTC+1). Open to remote work and EU relocation, available with 1 week's notice.
 
 ### 📈 Recent impact
 
